@@ -1,0 +1,9 @@
+torch
+transformers
+trl
+peft
+datasets
+bitsandbytes
+accelerate
+pandas
+tqdm

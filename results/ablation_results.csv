@@ -1,0 +1,6 @@
+exp_name,rank,target_modules,trainable_params,trainable_ratio,best_eval_loss,best_ppl,last_train_loss,train_time_sec,peak_mem_gb
+r4_full,4,"q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj",10911744,0.002308,0.241751,1.2735,0.180726,3413.62,10.79
+r8_full,8,"q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj",21823488,0.004604,0.242655,1.2747,0.176901,3357.0,18.8
+r16_full,16,"q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj",43646976,0.009167,0.242716,1.2748,0.180594,3327.98,26.45
+r8_qv,8,"q_proj,v_proj",3833856,0.000812,0.273814,1.315,0.287301,2668.55,16.16
+r8_qkvo,8,"q_proj,k_proj,v_proj,o_proj",7667712,0.001623,0.258891,1.295,0.246551,2879.25,10.77
